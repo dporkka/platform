@@ -50,12 +50,12 @@
     "@hcengineering/text": "^0.6.5",
     "@hcengineering/diffview": "^0.6.0",
     "@hcengineering/uploader": "^0.6.0",
-    "svelte": "^4.2.19",
+    "svelte": "^5.55.9",
     "@hcengineering/client": "^0.6.18",
     "@hcengineering/collaborator-client": "^0.6.4",
     "fast-equals": "^5.2.2",
     "png-chunks-extract": "^1.0.0",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.0"
   },
   "repository": "https://github.com/hcengineering/platform",
   "publishConfig": {
