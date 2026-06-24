@@ -50,7 +50,7 @@
     "@hcengineering/importer": "^0.6.1",
     "@hcengineering/model": "^0.6.11",
     "@hcengineering/rank": "^0.6.4",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.1",
     "@hcengineering/server-token": "^0.6.11",
     "@hcengineering/server-core": "^0.6.1",
     "@hcengineering/server-client": "^0.6.0",
@@ -61,6 +61,6 @@
     "@hcengineering/minio": "^0.6.0",
     "fast-equals": "^5.2.2",
     "@hcengineering/text": "^0.6.5",
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^5.1.0"
   }
 }
