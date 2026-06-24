@@ -62,6 +62,6 @@
     "@livekit/krisp-noise-filter": "^0.2.16",
     "@livekit/track-processors": "^0.3.3",
     "livekit-client": "^2.9.0",
-    "svelte": "^4.2.19"
+    "svelte": "^5.56.4"
   }
 }
